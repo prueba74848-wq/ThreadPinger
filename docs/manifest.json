@@ -1,8 +1,15 @@
 {
-  "name": "Ping in Thread",
-  "description": "Long-press a message and choose \"Ping in thread\" to open the author's thread and ping them in it.",
-  "authors": [{ "name": "prueba74848-wq" }],
-  "main": "index.js",
-  "hash": "aec08e7a9af1243a7c2464543e723c93482b77a7d5b4202ca407cf3cc21fd331",
-  "vendetta": { "icon": "ic_message" }
+    "name": "Ping in Thread",
+    "description": "Adds a Ping in thread option to messages that jumps to the user's thread and pings them there",
+    "authors": [
+        {
+            "name": "prueba74848-wq",
+            "id": "0"
+        }
+    ],
+    "main": "index.js",
+    "vendetta": {
+        "icon": "ic_search"
+    },
+    "hash": "d9bcc3b14e72491c36a77a1d8f150f4ab048576b10ad6276286fc350203a8b71"
 }
