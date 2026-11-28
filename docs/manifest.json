@@ -1,0 +1,8 @@
+{
+  "name": "Ping in Thread",
+  "description": "Long-press a message and choose \"Ping in thread\" to open the author's thread and ping them in it.",
+  "authors": [{ "name": "prueba74848-wq" }],
+  "main": "index.js",
+  "hash": "aec08e7a9af1243a7c2464543e723c93482b77a7d5b4202ca407cf3cc21fd331",
+  "vendetta": { "icon": "ic_message" }
+}
