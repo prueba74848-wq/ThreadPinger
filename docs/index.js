@@ -381,6 +381,19 @@ ${diag.join("\n")}`;
     toasts.showToast("Ping in thread failed (details copied to clipboard)", assets.getAssetIDByName("Small"));
   }
 }
+const ROW_ORDER = ["Remove Edit History", "Delete Kept Message", "View thread", "Ping in thread"];
+// Insert a menu row at a fixed place regardless of which plugin patched first.
+function insertOrdered(rows, el, label) {
+  const mine = ROW_ORDER.indexOf(label);
+  let above = -1, below = -1;
+  rows.forEach((r, i) => {
+    const o = ROW_ORDER.indexOf(r && r.props && r.props.label);
+    if (o < 0 || o === mine) return;
+    if (o < mine) above = i;
+    else if (below < 0) below = i;
+  });
+  rows.splice(above >= 0 ? above + 1 : below >= 0 ? below : 0, 0, el);
+}
 let unpatchOpenLazy = null;
 const index = {
   onLoad() {
@@ -430,7 +443,7 @@ const index = {
               })
             );
             if (rows) {
-              rows.unshift(button);
+              insertOrdered(rows, button, "Ping in thread");
               return;
             }
           }
